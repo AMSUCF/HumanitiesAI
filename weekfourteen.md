@@ -36,7 +36,17 @@ Once Claude creates the skill, it will provide the file as a .zip. Save that and
 
 ### Option Two: A Local Model at CHDR (Extra Credit up to 6 points)
 
-For this option, you'll try out a local model at UCF's Center for Humanities and Digital Research (CHDR). Details are coming soon.
+For this option, you'll try out the local models running on the Open WebUI computer at UCF's Center for Humanities and Digital Research (CHDR), in Trevor Colbourn Hall 325. Open WebUI is free, open-source software for chatting with language models. It works much like the Claude and ChatGPT interfaces, but everything runs on CHDR's own hardware: there's no web search, and nothing you type leaves the machine. It's the Week Twelve experiment at a much larger scale. The model selector includes Gemma 4 E4B, the same model the Week Twelve Ollama option defaulted to, alongside models many times its size: Muse Glimmer and GPT-OSS (20b and 120b).
+
+In brief:
+
+1. Go to TCH 325 and find the computer with the blue "Open WebUI Computer" sticky note, to the left of the large flatbed scanner. If a meeting or presentation is going on in the room, ask the CHDR staff before sitting down.
+2. Log in to the computer with your NID, open the browser to `http://localhost:8080`, and sign in with the shared student guest account. The login is on the Canvas guide linked below.
+3. It's a shared account, so make your own folder and keep your chats in it. A folder can also carry a system prompt, which is the easiest way to turn one of these models into a custom bot of your own.
+4. Try more than one model on the same prompts, and compare them with each other and with what you ran in Week Twelve.
+5. Before you leave, export your chats (to your OneDrive, for example), sign out of Open WebUI, and sign out of Windows. Don't shut the computer down.
+
+The full walkthrough, with the guest login, screenshots of every part of the interface, and who to contact if you get stuck, is the **[CHDR Open WebUI Guide](https://webcourses.ucf.edu/courses/1516122/pages/week-fourteen-chdr-open-webui-guide)** page in this week's Canvas module. Bring screenshots or excerpts from your exported chats to the discussion below.
 
 ### Option Three: Fine-Tuning (Extra Credit up to 10 points)
 
