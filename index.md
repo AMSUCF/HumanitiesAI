@@ -149,11 +149,12 @@ deadline. If circumstances require extension beyond that deadline,
 please reach out to the instructor immediately.
 
 There is an extra credit making exercise available in Week 14 ("The
-Net Is Vast and Infinite" -- Custom Bots) for those who miss a week or
-want to push further with agentic tools: up to 6 points for building
-and sharing a custom Claude Skill, up to 6 points for trying a local
-model at UCF's Center for Humanities and Digital Research (CHDR), and
-up to 10 points for fine-tuning a small model on the semester's
+Net Is Vast and Infinite" -- Custom Bots) for those who miss a week,
+would rather make up the Final Reflection's points with hands-on work,
+or want to push further with agentic tools: up to 6 points for building
+and sharing a custom skill in Claude or ChatGPT, up to 6 points for
+trying a local model at UCF's Center for Humanities and Digital
+Research (CHDR), and up to 10 points for fine-tuning a small model on a
 public-domain corpus. Grades will be
 available through Webcourses and updated weekly.
 
@@ -325,7 +326,7 @@ No module this week -- enjoy the Thanksgiving break! There is no new reading, ex
 -   [Cohen, Dan. "Scholarship Will Soon Be Much Harder to Save." *Humane Ingenuity.* September 2, 2026.](https://newsletter.dancohen.org/archive/scholarship-will-soon-be-much-harder-to-save/)
 -   [Doctorow, Cory. "Separable." *Pluralistic.* November 3, 2026.](https://pluralistic.net/2026/11/03/nobody-is-home/#metabolizers)
 -   **Recommended viewing, after the course:** *Mrs. Davis* (Peacock), *Pluribus* (Apple TV), *Upload* (Prime Video), *Ghost in the Shell: Stand Alone Complex*, the *Matrix* films, *VisionQuest*, and *Her*.
--   [**Extra Credit Exercise: Custom Bots**](weekfourteen.md) -- choose one or more tiers: build and share a custom Claude Skill (up to 6 points), try a local model at CHDR (up to 6 points), or fine-tune a small model on a public-domain corpus (up to 10 points).
+-   [**Extra Credit Exercise: Custom Bots**](weekfourteen.md) -- choose one or more tiers: build and share a custom skill in Claude or ChatGPT (up to 6 points), try a local model at CHDR (up to 6 points), or fine-tune a small model on a public-domain corpus (up to 10 points).
 
 ### Final Reflection (Due Thursday, December 10)
 
